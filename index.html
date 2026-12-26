@@ -199,6 +199,22 @@ form{padding:24px 20px}
 @media(max-width:420px){.mcta{display:none!important}}
 .links a.fb{border:1.5px solid #e5b83b;color:#f3cf66}a.pj{display:block}.pj img{height:170px}@media(min-width:961px){.wide{grid-column:span 2}}
 .pj img{height:auto;aspect-ratio:4/3}#cv img{max-width:560px!important}
+
+@media(max-width:960px){
+html{scroll-padding-top:72px}
+.nav{flex-wrap:wrap;height:auto;min-height:66px;padding-block:9px;gap:8px}
+.logo{order:1;margin-right:auto;gap:8px;min-width:0;line-height:1.2}
+.logo img,header .logo img{width:44px;height:44px;flex:none}
+.hb{order:2;width:40px;height:38px;flex:none}
+.mcta{order:3;display:inline-block!important;flex:none;padding:10px 14px;font-size:.8rem;line-height:1.2}
+.links{order:4;width:100%}.links a.fb{text-align:center}
+.hero{padding:104px 0 80px}}
+@media(max-width:620px){
+header .logo{font-size:.95rem}header .logo span{display:block}
+.hero h1{font-size:clamp(1.85rem,8.4vw,2.3rem)}
+.chips{margin-top:24px;gap:8px}.fc{display:none}.mock{padding:0;margin-top:8px}
+.card.pj{padding:0}
+.sh{text-align:center;margin-inline:auto}}
 </style>
 </head>
 <body>
@@ -218,7 +234,7 @@ form{padding:24px 20px}
 </defs></svg>
 
 <header id="hd"><div class="wrap nav">
- <a href="#home" class="logo"><img src="logo1.png" alt="PMP Technologies logo" onerror="this.style.display='none'">PMP Technologies</a>
+ <a href="#home" class="logo"><img src="logo1.png" alt="PMP Technologies logo" onerror="this.style.display='none'"><b style="font:inherit">PMP <span>Technologies</span></b></a>
  <button class="hb" id="hb" aria-label="Menu" aria-expanded="false">☰</button>
  <a href="#contact" class="mcta">Start a Project</a>
  <nav class="links" id="lk">
